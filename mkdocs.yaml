@@ -119,13 +119,12 @@ plugins:
             merge_init_into_class: true
             show_submodules: false
             filters: ["!^_[^_]", "!^__init__"]
-            show_inherited_members: false
+            inherited_members: false
             annotations_path: source
             docstring_options:
               ignore_init_summary: true
             line_length: 80
             show_root_members_full_path: false
-            show_module_member_docstring: true
   - mkdocs-jupyter
 nav:
 - Home: index.md
