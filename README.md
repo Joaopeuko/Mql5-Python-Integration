@@ -58,6 +58,14 @@ mqpy --symbol EURUSD --file_name my_strategy
 For detailed documentation, examples, and strategy explanations, visit:
 [https://joaopeuko.com/Mql5-Python-Integration/](https://joaopeuko.com/Mql5-Python-Integration/)
 
+## Ready-to-Use MT5 Indicators and EAs
+
+If you want compiled MetaTrader 5 indicators, Gold EAs, or prop-firm risk utilities without coding them in Python, I also release ready-to-run tools alongside MQPy.
+
+- [Free January SMC Indicator Pack on Patreon](https://www.patreon.com/joaopeuko/posts/january-pack-smc-179148222): 3 compiled `.ex5` indicators, free to download and active through Jan 31, 2027.
+- [Monthly MT5 Packs on Patreon](https://www.patreon.com/c/joaopeuko): 10-tool and 25-tool monthly packs with `.set` presets.
+- [Full MQL5 Market Catalog](https://joaopeuko.com/products/): permanent standalone licenses and searchable product finder.
+
 ## Support
 
 MQPy is a free and open-source project. If you'd like to support its development, consider becoming a sponsor.
