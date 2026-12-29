@@ -3,9 +3,10 @@
 </div>
 
 !!! sponsor "Support MQPy Development"
-    MQPy is a free and open-source project that needs your support to continue development!
+    MQPy is a free and open-source project. Support ongoing development and get monthly MetaTrader 5 indicator and EA packs on Patreon!
 
-    [💛 Become a Sponsor](https://github.com/sponsors/Joaopeuko){ .md-button .md-button--primary }
+    [Support on Patreon](https://www.patreon.com/c/joaopeuko){ .md-button .md-button--primary }
+    [GitHub Sponsors](https://github.com/sponsors/Joaopeuko){ .md-button }
 
 # MQPy
 

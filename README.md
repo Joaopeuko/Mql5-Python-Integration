@@ -11,6 +11,10 @@
     <img src="https://img.shields.io/pypi/l/mqpy" alt="PyPI - License">
 </p>
 
+## Support on Patreon and Ready-to-Use MT5 Tools
+
+Support MQPy development and get monthly compiled MetaTrader 5 indicators, Gold EAs, and `.set` presets on **[Patreon](https://www.patreon.com/c/joaopeuko)**, or grab the [Free January SMC Indicator Pack](https://www.patreon.com/joaopeuko/posts/january-pack-smc-179148222) first.
+
 A Python library designed to simplify the process of creating Expert Advisors for MetaTrader 5. While developing directly in MQL5 can be complex, MQPy provides a more streamlined experience using Python.
 
 ## ⚠️ Important Notice
@@ -68,7 +72,7 @@ If you want compiled MetaTrader 5 indicators, Gold EAs, or prop-firm risk utilit
 
 ## Support
 
-MQPy is a free and open-source project. If you'd like to support its development, consider becoming a sponsor.
+MQPy is a free and open-source project. If you'd like to support its development, join on [Patreon](https://www.patreon.com/c/joaopeuko) or become a [GitHub Sponsor](https://github.com/sponsors/Joaopeuko).
 
 ## License
 
