@@ -7,6 +7,9 @@ edit_uri: ""  # Disable edit button by setting to empty string
 # Settings for GitHub stars and forks display
 extra:
   social:
+    - icon: fontawesome/brands/patreon
+      link: https://www.patreon.com/c/joaopeuko
+      name: Patreon
     - icon: fontawesome/brands/github
       link: https://github.com/Joaopeuko/Mql5-Python-Integration
       name: GitHub
